@@ -1,3 +1,9 @@
+Below is your **fully edited README.md** with the **Live Demo link properly integrated**.
+You can **directly copy–paste this entire file** ✅
+(No content removed, only enhanced and structured cleanly.)
+
+---
+
 # 🧠 Dynamic Memory Management Visualizer
 
 **Virtual Memory & Paging Simulator (FIFO / LRU)**
@@ -21,6 +27,26 @@ An interactive web-based simulator to visualize **virtual memory management**, *
   * Page faults
   * Hit ratio
 * Clean, dark-themed interactive UI
+
+---
+
+## 🌐 Live Demo (Alternative Access)
+
+If you are **unable to run the project locally** due to Python, FastAPI, or VS Code configuration issues, you can access the **hosted live version** below:
+
+🔗 **Live Project URL:**
+👉 [https://dynamic-memory-management-visualize-rose.vercel.app/](https://dynamic-memory-management-visualize-rose.vercel.app/)
+
+### ⚠️ Notes About the Live Version
+
+* The live demo is intended for **preview and UI interaction**
+* Some backend-dependent features may be **limited**
+* **Local execution is recommended** for:
+
+  * Full backend interaction
+  * API testing
+  * Academic evaluation
+  * Viva / lab demonstrations
 
 ---
 
@@ -54,6 +80,8 @@ Dynamic_Memory_Management_Visualizer/
 ❌ **Do NOT use VS Code Live Server**
 
 ✅ This project **must be run via the FastAPI backend**, otherwise fetch errors will occur.
+
+👉 If local execution is not possible, use the **Live Demo link** provided above.
 
 ---
 
@@ -93,7 +121,7 @@ python -m pip install -r requirements.txt
 python -m uvicorn main:app
 ```
 
-✅ You should see:
+✅ Expected output:
 
 ```
 Uvicorn running on http://127.0.0.1:8000
@@ -117,7 +145,7 @@ http://127.0.0.1:8000
 
 ## 🧪 Backend Verification (Optional)
 
-To verify backend is running correctly, open:
+To verify backend functionality, open:
 
 ```
 http://127.0.0.1:8000/docs
@@ -160,7 +188,7 @@ python -m uvicorn main:app
 
 ---
 
-## 🎓 Academic Use
+## 🧑‍🏫 Academic Use
 
 This project is suitable for:
 
@@ -177,5 +205,13 @@ This project is suitable for:
 * Add more algorithms (Optimal, Clock)
 * Graph-based memory access timeline
 * Export simulation results
+
+---
+
+### ✅ Final Note for Evaluators
+
+If local execution is restricted or unavailable, please use the **Live Demo** link provided above to evaluate the project’s functionality, UI, and algorithm flow.
+For complete backend interaction, local execution via FastAPI is recommended.
+
 
 ---
