@@ -1,9 +1,3 @@
-Below is your **fully edited README.md** with the **Live Demo link properly integrated**.
-You can **directly copy–paste this entire file** ✅
-(No content removed, only enhanced and structured cleanly.)
-
----
-
 # 🧠 Dynamic Memory Management Visualizer
 
 **Virtual Memory & Paging Simulator (FIFO / LRU)**
